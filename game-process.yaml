@@ -2,6 +2,7 @@ payload:
   - PROCESS-NAME,destiny2.exe
   - PROCESS-NAME,deadlock.exe
   - PROCESS-NAME,marathon.exe
+  - AND,((PROCESS-NAME,Warframe.x64.exe),(GEOIP,CN)),DIRECT
   - PROCESS-NAME,warframe.x64.exe
   - PROCESS-NAME,BEService.exe
   - PROCESS-NAME,PathOfExile.exe
